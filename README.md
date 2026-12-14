@@ -2,7 +2,7 @@
 
 피아노 녹음이나 영상에서 음표를 추출하고, 오른손과 왼손을 나눠 MIDI로 저장하는 Windows 64비트 프로그램입니다.
 
-## [Windows용 ZIP 다운로드 · v1.7 (355 MB)](https://github.com/jun34317388-rgb/Piano2MIDI-Releases/releases/download/v1.7/Piano2MIDI-Windows-1.7.zip)
+## [Windows용 ZIP 다운로드 · v1.7 (355 MB)](https://github.com/SeoJin607/Piano2MIDI-Releases/releases/download/v1.7/Piano2MIDI-Windows-1.7.zip)
 
 1. 내려받은 ZIP을 우클릭하고 **모두 압축 풀기**를 선택하세요.
 2. 압축을 푼 폴더에서 **Piano2MIDI.exe**를 더블클릭하세요. 옆의 `_internal` 폴더도 함께 두세요.
@@ -11,7 +11,7 @@
 
 Python 설치나 PowerShell 명령 입력은 필요 없습니다. YouTube 영상은 인터넷 연결이 필요합니다. 기본 저장 위치는 다운로드 폴더입니다.
 
-[릴리스 목록](https://github.com/jun34317388-rgb/Piano2MIDI-Releases/releases)에서 **Piano2MIDI-Windows-1.7.zip**을 선택하세요. GitHub의 자동 생성 Source code 압축 파일에는 프로그램이 들어 있지 않습니다.
+[릴리스 목록](https://github.com/SeoJin607/Piano2MIDI-Releases/releases)에서 **Piano2MIDI-Windows-1.7.zip**을 선택하세요. GitHub의 자동 생성 Source code 압축 파일에는 프로그램이 들어 있지 않습니다.
 
 ## 1.7에서 달라진 점
 
@@ -20,7 +20,7 @@ Python 설치나 PowerShell 명령 입력은 필요 없습니다. YouTube 영상
 - 변환을 연속으로 진행할 때 AI 모델을 재사용합니다. 튜닝 추정이 안정적이면 A4 주파수를 표시합니다.
 - 잔향이 강하면 반복음이 남을 수 있습니다. 낙하 노트가 보이는 영상은 영상 보조를 자동으로 설정하세요.
 
-[이전 버전 1.6](https://github.com/jun34317388-rgb/Piano2MIDI-Releases/releases/tag/v1.6) · [이전 버전 1.3](https://github.com/jun34317388-rgb/Piano2MIDI-Releases/releases/tag/v1.3)
+[이전 버전 1.6](https://github.com/SeoJin607/Piano2MIDI-Releases/releases/tag/v1.6) · [이전 버전 1.3](https://github.com/SeoJin607/Piano2MIDI-Releases/releases/tag/v1.3)
 
 ## 구성 요소
 
